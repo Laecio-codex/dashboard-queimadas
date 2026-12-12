@@ -1,25 +1,30 @@
 
-import csv
-
 def importar_csv(caminho):
-    with open(caminho, "r", encoding="utf-8-sig", newline="") as arquivo:
-        leitor = csv.reader(arquivo)
 
-        cabecalho = next(leitor, None)
+    with open(caminho, "r", encoding="utf-8-sig") as arquivo:
 
-        if cabecalho is None:
-            raise ValueError("O arquivo CSV está vazio.")
+        # Lê o cabeçalho e separa os nomes das colunas
+        cabecalho = arquivo.readline().strip().split(",")
 
-        registros = list(leitor)
+        registros = []
+
+        # Percorre as linhas restantes do arquivo
+        numero_linha = 1
+
+        for linha in arquivo:
+            numero_linha += 1
+
+            linha = linha.strip()
+
+            if linha != "":
+                valores = linha.split(",")
+
+                # Verifica se a linha possui a quantidade correta de campos
+                if len(valores) != len(cabecalho):
+                    raise ValueError(
+                        f"Erro na linha {numero_linha}: quantidade de campos incorreta."
+                    )
+
+                registros.append(valores)
 
     return cabecalho, registros
-
-
-if __name__ == "__main__":
-    caminho = "dados/focos_ma_2025.csv"
-
-    cabecalho, registros = importar_csv(caminho)
-
-    print("Colunas:", cabecalho)
-    print("Quantidade de registros:", len(registros))
-    print("Primeiro registro:", registros[0] if registros else "Nenhum registro encontrado")
