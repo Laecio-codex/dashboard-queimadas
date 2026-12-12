@@ -1,0 +1,125 @@
+=================================================================
+             DASHBOARD DE QUEIMADAS
+       RELATÓRIO DE ANÁLISE ESTATÍSTICA
+              MARANHÃO - 2025
+=================================================================
+
+BASE DE DADOS: focos_ma_2025.csv
+TOTAL DE REGISTROS: 24300
+
+=================================================================
+1. ESTATÍSTICAS GERAIS
+=================================================================
+
+Campo: FRP
+Quantidade de valores válidos: 24300
+Valores ausentes: 0
+Soma: 1223849.6
+Média: 50.36
+Máximo: 4200.8
+Mínimo: 2.8
+
+Campo: RiscoFogo
+Quantidade de valores válidos: 23889
+Valores ausentes: 411
+Soma: 20423.67
+Média: 0.85
+Máximo: 1.0
+Mínimo: 0.0
+
+Campo: Precipitacao
+Quantidade de valores válidos: 23928
+Valores ausentes: 372
+Soma: 10234.34
+Média: 0.43
+Máximo: 55.19
+Mínimo: 0.0
+
+Campo: DiaSemChuva
+Quantidade de valores válidos: 22729
+Valores ausentes: 1571
+Soma: 341341
+Média: 15.02
+Máximo: 120
+Mínimo: 0
+
+=================================================================
+2. DISTRIBUIÇÃO POR BIOMA
+=================================================================
+Amazônia | Registros: 6624 | Percentual: 27.26%
+Cerrado | Registros: 17334 | Percentual: 71.33%
+Caatinga | Registros: 342 | Percentual: 1.41%
+
+=================================================================
+3. MUNICÍPIOS COM MAIS REGISTROS
+=================================================================
+1º - MIRADOR | Registros: 1193 | Percentual: 4.91%
+2º - ALTO PARNAÍBA | Registros: 854 | Percentual: 3.51%
+3º - GRAJAÚ | Registros: 755 | Percentual: 3.11%
+4º - BARRA DO CORDA | Registros: 704 | Percentual: 2.9%
+5º - BALSAS | Registros: 675 | Percentual: 2.78%
+6º - CAXIAS | Registros: 454 | Percentual: 1.87%
+7º - SANTA LUZIA | Registros: 450 | Percentual: 1.85%
+8º - FERNANDO FALCÃO | Registros: 385 | Percentual: 1.58%
+9º - BOM JARDIM | Registros: 344 | Percentual: 1.42%
+10º - CAROLINA | Registros: 342 | Percentual: 1.41%
+
+=================================================================
+4. DISTRIBUIÇÃO MENSAL
+=================================================================
+Janeiro | Registros: 434 | Percentual: 1.79%
+Fevereiro | Registros: 105 | Percentual: 0.43%
+Março | Registros: 63 | Percentual: 0.26%
+Abril | Registros: 134 | Percentual: 0.55%
+Maio | Registros: 455 | Percentual: 1.87%
+Junho | Registros: 755 | Percentual: 3.11%
+Julho | Registros: 1548 | Percentual: 6.37%
+Agosto | Registros: 2493 | Percentual: 10.26%
+Setembro | Registros: 4595 | Percentual: 18.91%
+Outubro | Registros: 5019 | Percentual: 20.65%
+Novembro | Registros: 5784 | Percentual: 23.8%
+Dezembro | Registros: 2915 | Percentual: 12.0%
+
+=================================================================
+5. TOP 10 MAIORES VALORES DE FRP
+=================================================================
+1º | FRP: 4200.8 | Município: LAGOA DO MATO | Data: 2025/08/31 17:11:00
+2º | FRP: 3748.3 | Município: LAGOA DO MATO | Data: 2025/08/31 17:11:00
+3º | FRP: 3641.7 | Município: BARRA DO CORDA | Data: 2025/09/08 17:26:00
+4º | FRP: 3515.3 | Município: BARRA DO CORDA | Data: 2025/09/08 17:26:00
+5º | FRP: 2765.6 | Município: BARRA DO CORDA | Data: 2025/09/08 17:26:00
+6º | FRP: 2155.3 | Município: BARRA DO CORDA | Data: 2025/09/08 17:26:00
+7º | FRP: 2104.4 | Município: LUÍS DOMINGUES | Data: 2025/12/07 18:00:00
+8º | FRP: 2102.3 | Município: LUÍS DOMINGUES | Data: 2025/12/07 18:00:00
+9º | FRP: 1939.9 | Município: BENEDITO LEITE | Data: 2025/08/31 17:11:00
+10º | FRP: 1854.5 | Município: ITINGA DO MARANHÃO | Data: 2025/11/27 18:06:00
+
+=================================================================
+6. TOP 10 MENORES VALORES DE FRP
+=================================================================
+1º | FRP: 2.8 | Município: MONÇÃO | Data: 2025/12/25 18:02:00
+2º | FRP: 2.9 | Município: PEDRO DO ROSÁRIO | Data: 2025/12/15 18:10:00
+3º | FRP: 3.3 | Município: SANTA QUITÉRIA DO MARANHÃO | Data: 2025/12/17 17:49:00
+4º | FRP: 3.4 | Município: GODOFREDO VIANA | Data: 2025/12/25 18:02:00
+5º | FRP: 3.7 | Município: NOVA OLINDA DO MARANHÃO | Data: 2025/08/27 17:54:00
+6º | FRP: 3.7 | Município: SERRANO DO MARANHÃO | Data: 2025/10/09 17:47:00
+7º | FRP: 3.7 | Município: TURIAÇU | Data: 2025/12/20 18:06:00
+8º | FRP: 3.8 | Município: CURURUPU | Data: 2025/09/01 17:52:00
+9º | FRP: 3.8 | Município: PINHEIRO | Data: 2025/11/27 18:06:00
+10º | FRP: 3.9 | Município: SÃO LUÍS | Data: 2025/06/27 17:45:00
+
+=================================================================
+7. PRINCIPAIS DESCOBERTAS
+=================================================================
+Bioma com mais registros: Cerrado (17334 registros).
+Participação: 71.33%.
+Município com mais registros: MIRADOR (1193 registros).
+Mês com mais registros: Novembro (5784 registros).
+Registros entre agosto e novembro: 17891 (73.63% do total).
+Média de FRP: 50.36.
+Maior valor de FRP registrado: 4200.8.
+
+=================================================================
+FIM DO RELATÓRIO
+Dashboard de Queimadas - Maranhão - 2025
+=================================================================

@@ -1,5 +1,6 @@
 
 from armazenamento import armazenar_dados
+from relatorio import gerar_relatorio
 
 from consultas import (
     buscar_linear,
@@ -228,6 +229,7 @@ def main():
         print("7 - Cinco municípios com mais registros")
         print("8 - Distribuição por mês")
         print("9 - Ordenar registros de um município por FRP")
+        print("10 - Gerar relatório TXT")
         print("0 - Sair")
 
         opcao = input("\nEscolha uma opção: ")
@@ -259,12 +261,23 @@ def main():
         elif opcao == "9":
             opcao_ordenar_municipio(dados)
 
+        elif opcao == "10":
+            try:
+                caminho = gerar_relatorio(dados)
+
+                print("\nRelatório gerado com sucesso!")
+                print("Arquivo:", caminho)
+
+            except OSError as erro:
+                print("\nNão foi possível gerar o relatório:", erro)
+
         elif opcao == "0":
             print("\nEncerrando o Dashboard. Até mais!")
             break
 
         else:
             print("\nOpção inválida. Tente novamente.")
+
 
 
 # INICIAR O PROGRAMA
